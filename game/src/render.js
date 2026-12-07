@@ -250,9 +250,9 @@ function drawHud(ctx, world) {
   ctx.arc(VIEW_W - 96, 38, 16, 0, Math.PI * 2);
   ctx.fill();
   text(ctx, TEAMS.away.name, VIEW_W - 122, 46, 24, PALETTE.text, 'right', 'bold');
-  // Score + clock, centre.
+  // Score + clock, centre. The clock turns gold in the last 30 seconds.
   text(ctx, `${world.score.home}  -  ${world.score.away}`, VIEW_W / 2, 44, 34, PALETTE.text, 'center', 'bold');
-  text(ctx, formatClock(world.clock), VIEW_W / 2, 68, 17, PALETTE.gold, 'center', 'bold');
+  text(ctx, formatClock(world.clock), VIEW_W / 2, 68, 17, world.clock <= 30 ? PALETTE.gold : PALETTE.text, 'center', 'bold');
   text(ctx, GAME_NAME.toUpperCase(), VIEW_W / 2, 20, 13, PALETTE.muted, 'center');
   // Hint line under the pitch.
   text(ctx, HINT, VIEW_W / 2, VIEW_H - 12, 14, PALETTE.muted, 'center');

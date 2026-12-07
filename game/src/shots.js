@@ -56,7 +56,7 @@ export function applyShot(world, name) {
         place(w, 'away', 'DF', 1, 1020, 500, Math.PI);
         place(w, 'away', 'GK', 0, PITCH.x + PITCH.w - 46, c.y - 20, Math.PI);
         w.controlled = w.ball.owner;
-        w.aim = { x: 1180, y: 340, hasMouse: true };
+        w.aim = { x: 1120, y: 320, hasMouse: true };
       });
       break;
     }
